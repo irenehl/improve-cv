@@ -1,4 +1,4 @@
-# Mejorar CV (Improve your CV)
+# Improve CV
 
 A Claude skill that improves your CV by talking with you, **in English or Spanish**. You upload your CV, answer a few simple questions and get a clear version in your own words, as a Google Doc or PDF.
 
@@ -31,13 +31,13 @@ Answer in your own words. You can skip any question, and nothing is created unti
 
 ## Install
 
-**On claude.ai or the app:** turn on code execution in settings, download `mejorar-cv.zip` from [Releases](https://github.com/irenehl/mejorar-cv/releases) and upload it from the plugins page, with Upload skill.
+**On claude.ai or the app:** turn on code execution in settings, download `improve-cv.zip` from [Releases](https://github.com/irenehl/improve-cv/releases/latest) and upload it from the plugins page, with Upload skill.
 
 **In Claude Code:**
 
 ```
-/plugin marketplace add irenehl/mejorar-cv
-/plugin install mejorar-cv@mejorar-cv
+/plugin marketplace add irenehl/improve-cv
+/plugin install improve-cv@improve-cv
 ```
 
 To create the PDF, the script uses Python 3.9 or later with the `reportlab` and `pypdf` libraries. The skill doesn't install anything. If they are missing, it still creates the version for Google Docs.
@@ -55,13 +55,13 @@ To create the PDF, the script uses Python 3.9 or later with the `reportlab` and 
 - **Google Docs doesn't show up:** connect Google Drive in the connector settings and ask again.
 - **A sentence doesn't sound like you:** say so and it will be changed before the file is created.
 
-For questions or bugs, [open an issue](https://github.com/irenehl/mejorar-cv/issues) in English or Spanish. Don't attach your real CV: issues are public.
+For questions or bugs, [open an issue](https://github.com/irenehl/improve-cv/issues) in English or Spanish. Don't attach your real CV: issues are public.
 
 ## En español
 
 Una skill para Claude que mejora tu CV conversando contigo, en español o en inglés. Subes tu CV, respondes unas preguntas simples y recibes una versión clara, con tus palabras, en Google Docs o PDF. No inventa datos ni números, y nada se genera hasta que apruebes el texto.
 
-**Para instalarla en claude.ai o la app:** activa la ejecución de código en la configuración, descarga `mejorar-cv.zip` desde [Releases](https://github.com/irenehl/mejorar-cv/releases) y súbelo desde la página de plugins, en Upload skill. Después adjunta tu CV y escribe "Mejora mi CV".
+**Para instalarla en claude.ai o la app:** activa la ejecución de código en la configuración, descarga `improve-cv.zip` desde [Releases](https://github.com/irenehl/improve-cv/releases/latest) y súbelo desde la página de plugins, en Upload skill. Después adjunta tu CV y escribe "Mejora mi CV".
 
 **Tus datos:** la skill no tiene servidor ni recopila nada. Solo crea un archivo en tu Google Drive si lo eliges al final, y no lo comparte con nadie.
 
@@ -69,4 +69,4 @@ Una skill para Claude que mejora tu CV conversando contigo, en español o en ing
 
 The advice for technology profiles takes ideas from [Agus Bellini's guide](https://x.com/soyagusbellini/status/2092664865160671547) (in Spanish). Agus is not involved in this project.
 
-Code and instructions under the [MIT license](LICENSE). The Roboto and Gabarito fonts use the SIL Open Font License, included in `skills/mejorar-cv/assets`.
+Code and instructions under the [MIT license](LICENSE). The Roboto and Gabarito fonts use the SIL Open Font License, included in `skills/improve-cv/assets`.

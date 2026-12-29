@@ -1,10 +1,10 @@
 ---
-name: mejorar-cv
+name: improve-cv
 description: Improves a CV or resume by interviewing the person, in English or Spanish. They upload their CV, answer a few simple questions one at a time, and get a clear, truthful, ATS-readable version as a Google Doc or PDF. Use when someone uploads a CV or resume to improve it, or asks to review, fix, rewrite, translate or tailor it to a job posting, build one from scratch, or make it readable for ATS filters. Usar también cuando alguien suba su CV, currículum u hoja de vida, o pida mejorarlo, corregirlo, armarlo desde cero, adaptarlo a una vacante o pasarlo a otro idioma.
 license: MIT
 ---
 
-# Mejorar CV (Improve your CV)
+# Improve CV
 
 The person uploads their CV and answers easy questions. You do the rest. It should feel like talking with someone who knows about CVs, not like filling in a form or reading a report.
 
