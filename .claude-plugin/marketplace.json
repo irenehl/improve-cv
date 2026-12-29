@@ -1,0 +1,12 @@
+{
+  "name": "mejorar-cv",
+  "description": "A skill that improves your CV by interviewing you, in English or Spanish.",
+  "owner": { "name": "irenehl" },
+  "plugins": [
+    {
+      "name": "mejorar-cv",
+      "source": "./",
+      "description": "Improves a CV with simple questions, in English or Spanish, without making anything up."
+    }
+  ]
+}

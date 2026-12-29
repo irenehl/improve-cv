@@ -1,0 +1,11 @@
+{
+  "name": "mejorar-cv",
+  "displayName": "Mejorar CV (Improve your CV)",
+  "version": "1.0.0",
+  "description": "Upload your CV, answer a few simple questions in English or Spanish, and get a clear, truthful CV that hiring systems can read, as a Google Doc or PDF.",
+  "author": { "name": "irenehl", "url": "https://github.com/irenehl" },
+  "homepage": "https://github.com/irenehl/mejorar-cv",
+  "repository": "https://github.com/irenehl/mejorar-cv",
+  "license": "MIT",
+  "keywords": ["cv", "resume", "curriculum", "hoja de vida", "ats", "job search", "empleo", "spanish"]
+}

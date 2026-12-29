@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+cvs/
+*.pdf
+*.docx
+*.zip
+cv.json
+sources.json
+cv.html
